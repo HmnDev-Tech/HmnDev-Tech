@@ -1,8 +1,8 @@
 {
- "key": "7cd923a4",
- "stars": 1926,
- "contributions": 659,
- "repos": 13,
+ "key": "f7b6ecdb",
+ "stars": 1936,
+ "contributions": 660,
+ "repos": 14,
  "followers": 127,
  "languages": [
   [
@@ -126,17 +126,21 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 13
  },
  "pins": [
@@ -145,7 +149,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 1826,
+   "stars": 1833,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -179,7 +183,7 @@
    "url": "https://github.com/HmnDev-Tech/Shevery-API",
    "text": "New API of Shevery that faster than Shizuku API",
    "fork": false,
-   "stars": 8,
+   "stars": 9,
    "language": "Java",
    "topics": []
   },
@@ -243,7 +247,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 1826,
+   "stars": 1833,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -259,7 +263,7 @@
    "url": "https://github.com/HmnDev-Tech/ShizuConfigs",
    "text": "Official \"Shevery\" module, that can monitor, create config.",
    "fork": false,
-   "stars": 59,
+   "stars": 60,
    "language": "JavaScript",
    "topics": [
     "adb-modules",
@@ -288,7 +292,7 @@
    "url": "https://github.com/HmnDev-Tech/How-App-Coded",
    "text": "How app coded? So, install module and see!",
    "fork": false,
-   "stars": 15,
+   "stars": 16,
    "language": "JavaScript",
    "topics": [
     "adb-modules",
@@ -330,7 +334,7 @@
    "url": "https://github.com/HmnDev-Tech/Shevery-API",
    "text": "New API of Shevery that faster than Shizuku API",
    "fork": false,
-   "stars": 8,
+   "stars": 9,
    "language": "Java",
    "topics": []
   },
@@ -350,6 +354,15 @@
    "fork": true,
    "stars": 2,
    "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "tokogram",
+   "url": "https://github.com/HmnDev-Tech/tokogram",
+   "text": "Some client for Telegram",
+   "fork": true,
+   "stars": 1,
+   "language": "Java",
    "topics": []
   },
   {
