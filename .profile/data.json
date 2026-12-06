@@ -1,6 +1,6 @@
 {
- "key": "823da46f",
- "stars": 1964,
+ "key": "bba9ba",
+ "stars": 1968,
  "contributions": 661,
  "repos": 14,
  "followers": 129,
@@ -133,7 +133,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 1859,
+   "stars": 1862,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -231,7 +231,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 1859,
+   "stars": 1862,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -255,6 +255,21 @@
    ]
   },
   {
+   "name": "How-App-Coded",
+   "url": "https://github.com/HmnDev-Tech/How-App-Coded",
+   "text": "How app coded? So, install module and see!",
+   "fork": false,
+   "stars": 17,
+   "language": "JavaScript",
+   "topics": [
+    "adb-modules",
+    "shevery",
+    "shevery-modules",
+    "shizuku",
+    "shizuku-module"
+   ]
+  },
+  {
    "name": "Obtainmond",
    "url": "https://github.com/HmnDev-Tech/Obtainmond",
    "text": "Get Android app updates straight from the source link!",
@@ -269,21 +284,6 @@
     "shevery",
     "shevery-api",
     "shizuku"
-   ]
-  },
-  {
-   "name": "How-App-Coded",
-   "url": "https://github.com/HmnDev-Tech/How-App-Coded",
-   "text": "How app coded? So, install module and see!",
-   "fork": false,
-   "stars": 16,
-   "language": "JavaScript",
-   "topics": [
-    "adb-modules",
-    "shevery",
-    "shevery-modules",
-    "shizuku",
-    "shizuku-module"
    ]
   },
   {
