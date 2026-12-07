@@ -1,9 +1,9 @@
 {
- "key": "cfbc7f50",
- "stars": 1977,
+ "key": "b9275304",
+ "stars": 1982,
  "contributions": 660,
  "repos": 14,
- "followers": 130,
+ "followers": 131,
  "languages": [
   [
    "Kotlin",
@@ -137,7 +137,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 1871,
+   "stars": 1876,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -235,7 +235,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 1871,
+   "stars": 1876,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -327,21 +327,21 @@
    "topics": []
   },
   {
+   "name": "essentials",
+   "url": "https://github.com/HmnDev-Tech/essentials",
+   "text": "Essential tools and mods for Android nerds",
+   "fork": true,
+   "stars": 3,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
    "name": "HmnDev-Tech.github.io",
    "url": "https://github.com/HmnDev-Tech/HmnDev-Tech.github.io",
    "text": "",
    "fork": false,
    "stars": 2,
    "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "essentials",
-   "url": "https://github.com/HmnDev-Tech/essentials",
-   "text": "Essential tools and mods for Android nerds",
-   "fork": true,
-   "stars": 2,
-   "language": "Kotlin",
    "topics": []
   },
   {
