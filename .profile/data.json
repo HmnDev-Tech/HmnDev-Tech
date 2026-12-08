@@ -1,6 +1,6 @@
 {
- "key": "bad9f632",
- "stars": 1989,
+ "key": "a240564",
+ "stars": 1993,
  "contributions": 660,
  "repos": 14,
  "followers": 131,
@@ -141,7 +141,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 1881,
+   "stars": 1884,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -220,7 +220,7 @@
    "url": "https://github.com/HmnDev-Tech/Obtainmond",
    "text": "Get Android app updates straight from the source link!",
    "fork": true,
-   "stars": 16,
+   "stars": 17,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -239,7 +239,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 1881,
+   "stars": 1884,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -267,7 +267,7 @@
    "url": "https://github.com/HmnDev-Tech/How-App-Coded",
    "text": "How app coded? So, install module and see!",
    "fork": false,
-   "stars": 18,
+   "stars": 19,
    "language": "JavaScript",
    "topics": [
     "adb-modules",
@@ -282,7 +282,7 @@
    "url": "https://github.com/HmnDev-Tech/Obtainmond",
    "text": "Get Android app updates straight from the source link!",
    "fork": true,
-   "stars": 16,
+   "stars": 17,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -317,7 +317,7 @@
    "url": "https://github.com/HmnDev-Tech/BPatch",
    "text": "The modernized Android rooting app with Jetpack Compose, APatch Fork!",
    "fork": true,
-   "stars": 11,
+   "stars": 12,
    "language": "Kotlin",
    "topics": []
   },
@@ -355,6 +355,15 @@
    "fork": true,
    "stars": 1,
    "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Overcast-Next",
+   "url": "https://github.com/HmnDev-Tech/Overcast-Next",
+   "text": "Weather is also Essential",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
    "topics": []
   },
   {
@@ -401,15 +410,6 @@
     "downloads",
     "localization"
    ]
-  },
-  {
-   "name": "Overcast-Next",
-   "url": "https://github.com/HmnDev-Tech/Overcast-Next",
-   "text": "Weather is also Essential",
-   "fork": true,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
   }
  ]
 }
