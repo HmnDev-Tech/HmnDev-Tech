@@ -1,7 +1,7 @@
 {
- "key": "ad59deca",
+ "key": "c73a170a",
  "stars": 2151,
- "contributions": 734,
+ "contributions": 737,
  "repos": 14,
  "followers": 153,
  "languages": [
@@ -22,16 +22,16 @@
    134881
   ],
   [
-   "CSS",
-   55919
-  ],
-  [
    "HTML",
-   41625
+   61484
   ],
   [
    "TypeScript",
-   22424
+   50167
+  ],
+  [
+   "CSS",
+   33501
   ]
  ],
  "days": [
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 6,
     "day": 22,
     "today": true
    },
