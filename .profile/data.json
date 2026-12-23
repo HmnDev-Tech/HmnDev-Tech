@@ -1,6 +1,6 @@
 {
- "key": "3c6350ab",
- "stars": 2152,
+ "key": "ec9da068",
+ "stars": 2155,
  "contributions": 737,
  "repos": 14,
  "followers": 154,
@@ -145,7 +145,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 2020,
+   "stars": 2023,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -243,7 +243,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 2020,
+   "stars": 2023,
    "language": "Kotlin",
    "topics": [
     "adb",
