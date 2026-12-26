@@ -1,8 +1,8 @@
 {
- "key": "25fe84eb",
- "stars": 2187,
- "contributions": 743,
- "repos": 14,
+ "key": "5ed8349a",
+ "stars": 2193,
+ "contributions": 744,
+ "repos": 15,
  "followers": 157,
  "languages": [
   [
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 26,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 13
  },
  "pins": [
@@ -157,7 +157,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 2055,
+   "stars": 2061,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -255,7 +255,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 2055,
+   "stars": 2061,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -426,6 +426,15 @@
     "text-reader",
     "text-viewer"
    ]
+  },
+  {
+   "name": "comput",
+   "url": "https://github.com/HmnDev-Tech/comput",
+   "text": "Comput — standalone Material 3 Expressive Android terminal: local PRoot Termux + Shevery ADB/sh console + Lab",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
   }
  ]
 }
