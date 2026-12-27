@@ -1,9 +1,9 @@
 {
- "key": "803a75cd",
- "stars": 2200,
+ "key": "80a76d7e",
+ "stars": 2212,
  "contributions": 751,
  "repos": 15,
- "followers": 158,
+ "followers": 159,
  "languages": [
   [
    "Kotlin",
@@ -133,7 +133,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 2068,
+   "stars": 2073,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -149,7 +149,7 @@
    "url": "https://github.com/HmnDev-Tech/BLE-Droid",
    "text": "Open the new advanced BLE App with Material 3 Expressive and Jetpack Compose!",
    "fork": false,
-   "stars": 18,
+   "stars": 19,
    "language": "Kotlin",
    "topics": [
     "app",
@@ -167,7 +167,7 @@
    "url": "https://github.com/HmnDev-Tech/Shevery-API",
    "text": "New API of Shevery that faster than Shizuku API",
    "fork": false,
-   "stars": 10,
+   "stars": 11,
    "language": "Java",
    "topics": []
   },
@@ -176,7 +176,7 @@
    "url": "https://github.com/HmnDev-Tech/chronics",
    "text": "Chronics — a local Android notification archive with full-text capture, filters, and Downloads export",
    "fork": false,
-   "stars": 5,
+   "stars": 6,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -196,7 +196,7 @@
    "url": "https://github.com/HmnDev-Tech/folio-reader",
    "text": "Read md files without suffering",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Kotlin",
    "topics": [
     "markdown",
@@ -212,7 +212,7 @@
    "url": "https://github.com/HmnDev-Tech/Obtainmond",
    "text": "Get Android app updates straight from the source link!",
    "fork": true,
-   "stars": 25,
+   "stars": 26,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -231,7 +231,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 2068,
+   "stars": 2073,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -247,7 +247,7 @@
    "url": "https://github.com/HmnDev-Tech/ShizuConfigs",
    "text": "Official \"Shevery\" module, that can monitor, create config.",
    "fork": false,
-   "stars": 71,
+   "stars": 72,
    "language": "JavaScript",
    "topics": [
     "adb-modules",
@@ -259,7 +259,7 @@
    "url": "https://github.com/HmnDev-Tech/Obtainmond",
    "text": "Get Android app updates straight from the source link!",
    "fork": true,
-   "stars": 25,
+   "stars": 26,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -276,7 +276,7 @@
    "url": "https://github.com/HmnDev-Tech/How-App-Coded",
    "text": "How app coded? So, install module and see!",
    "fork": false,
-   "stars": 22,
+   "stars": 23,
    "language": "JavaScript",
    "topics": [
     "adb-modules",
@@ -291,7 +291,7 @@
    "url": "https://github.com/HmnDev-Tech/BLE-Droid",
    "text": "Open the new advanced BLE App with Material 3 Expressive and Jetpack Compose!",
    "fork": false,
-   "stars": 18,
+   "stars": 19,
    "language": "Kotlin",
    "topics": [
     "app",
@@ -309,7 +309,7 @@
    "url": "https://github.com/HmnDev-Tech/BPatch",
    "text": "The modernized Android rooting app with Jetpack Compose, APatch Fork!",
    "fork": true,
-   "stars": 14,
+   "stars": 15,
    "language": "Kotlin",
    "topics": []
   },
@@ -318,7 +318,7 @@
    "url": "https://github.com/HmnDev-Tech/Shevery-API",
    "text": "New API of Shevery that faster than Shizuku API",
    "fork": false,
-   "stars": 10,
+   "stars": 11,
    "language": "Java",
    "topics": []
   },
@@ -327,7 +327,7 @@
    "url": "https://github.com/HmnDev-Tech/chronics",
    "text": "Chronics — a local Android notification archive with full-text capture, filters, and Downloads export",
    "fork": false,
-   "stars": 5,
+   "stars": 6,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -347,8 +347,17 @@
    "url": "https://github.com/HmnDev-Tech/essentials",
    "text": "Essential tools and mods for Android nerds",
    "fork": true,
-   "stars": 5,
+   "stars": 6,
    "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "tokogram",
+   "url": "https://github.com/HmnDev-Tech/tokogram",
+   "text": "Some client for Telegram",
+   "fork": true,
+   "stars": 3,
+   "language": "Java",
    "topics": []
   },
   {
@@ -361,30 +370,12 @@
    "topics": []
   },
   {
-   "name": "tokogram",
-   "url": "https://github.com/HmnDev-Tech/tokogram",
-   "text": "Some client for Telegram",
-   "fork": true,
-   "stars": 2,
-   "language": "Java",
-   "topics": []
-  },
-  {
    "name": "Overcast-Next",
    "url": "https://github.com/HmnDev-Tech/Overcast-Next",
    "text": "Weather is also Essential",
    "fork": true,
-   "stars": 2,
+   "stars": 3,
    "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "HmnDev-Tech",
-   "url": "https://github.com/HmnDev-Tech/HmnDev-Tech",
-   "text": "",
-   "fork": false,
-   "stars": 2,
-   "language": null,
    "topics": []
   },
   {
@@ -392,7 +383,7 @@
    "url": "https://github.com/HmnDev-Tech/folio-reader",
    "text": "Read md files without suffering",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Kotlin",
    "topics": [
     "markdown",
@@ -404,11 +395,20 @@
    ]
   },
   {
+   "name": "HmnDev-Tech",
+   "url": "https://github.com/HmnDev-Tech/HmnDev-Tech",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": null,
+   "topics": []
+  },
+  {
    "name": "comput",
    "url": "https://github.com/HmnDev-Tech/comput",
    "text": "Comput — standalone Material 3 Expressive Android terminal: local PRoot Termux + Shevery ADB/sh console + Lab",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Java",
    "topics": []
   }
