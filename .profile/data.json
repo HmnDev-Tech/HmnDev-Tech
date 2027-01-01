@@ -1,9 +1,9 @@
 {
- "key": "28b5f7c0",
- "stars": 2257,
+ "key": "197b0f65",
+ "stars": 2263,
  "contributions": 755,
  "repos": 15,
- "followers": 166,
+ "followers": 168,
  "languages": [
   [
    "Kotlin",
@@ -153,7 +153,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 2114,
+   "stars": 2120,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -232,7 +232,7 @@
    "url": "https://github.com/HmnDev-Tech/Obtainmond",
    "text": "Get Android app updates straight from the source link!",
    "fork": true,
-   "stars": 26,
+   "stars": 27,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -251,7 +251,7 @@
    "url": "https://github.com/HmnDev-Tech/shevery",
    "text": "Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.",
    "fork": false,
-   "stars": 2114,
+   "stars": 2120,
    "language": "Kotlin",
    "topics": [
     "adb",
@@ -279,7 +279,7 @@
    "url": "https://github.com/HmnDev-Tech/Obtainmond",
    "text": "Get Android app updates straight from the source link!",
    "fork": true,
-   "stars": 26,
+   "stars": 27,
    "language": "Kotlin",
    "topics": [
     "adb",
